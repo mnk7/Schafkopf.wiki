@@ -1,5 +1,4 @@
 ## Willkommen im Schafkopf wiki!
 
-Dieses Projekt hat als Ziel eine einfach zu bedienende Schafkopf Multiplayer Anwendung zu bauen, die später mit einer KI erweitert wird.
+Dieses Projekt hat das Ziel eine einfach zu bedienende Schafkopf-Anwendung zu bauen, die später mit einer möglichst umfangreichen KI erweitert werden soll.
 
-Hier findet ihr die Modellierung: 
